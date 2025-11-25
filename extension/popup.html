@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <title>PhishCheck 🔒</title>
+    <link rel="stylesheet" href="popup.css" />
+</head>
+
+<body>
+    <div class="container">
+        <h2>PhishCheck 🔒</h2>
+        <div id="url-area">URL: <span id="current-url">loading...</span></div>
+        <button id="check-btn">Check site</button>
+
+        <div id="result" class="hidden">
+            <h3 id="label"><span id="lock-icon">🔒</span></h3>
+            <div id="probability-container">
+                <div id="probability-bar"></div>
+            </div>
+            <div id="probability-text"></div>
+
+            <div id="external-checks" class="hidden">
+                <h4>External Checks:</h4>
+                <pre id="external-results" style="max-height:150px; overflow:auto;"></pre>
+            </div>
+
+            <h4>Features Used:</h4>
+            <pre id="features" style="max-height:200px; overflow:auto;"></pre>
+        </div>
+
+        <div id="error" class="hidden"></div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,134 @@
+:root {
+    --bg: #0f172a;
+    --card: #0b1220;
+    --accent: #4caf50;
+    --danger: #ff5252;
+    --warning: #facc15;
+    --safe: #4caf50;
+    --text: #e6eef8;
+    --button-hover: rgba(255, 255, 255, 0.1);
+}
+
+body {
+    font-family: Inter, Arial, sans-serif;
+    margin: 0;
+    padding: 12px;
+    width: 360px;
+    background: linear-gradient(180deg, #081226, #0b1930);
+    color: var(--text);
+}
+
+.container {
+    border-radius: 10px;
+    padding: 16px;
+    background: rgba(255, 255, 255, 0.03);
+    box-shadow: 0 6px 18px rgba(2, 6, 23, 0.6);
+}
+
+h2 {
+    margin: 0 0 10px 0;
+    font-size: 20px;
+}
+
+#url-area {
+    font-size: 13px;
+    color: #bcd4ff;
+    margin-bottom: 10px;
+    word-break: break-word;
+}
+
+button {
+    background: linear-gradient(90deg, #3b82f6, #06b6d4);
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    width: 100%;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: linear-gradient(90deg, #2563eb, #0ea5e9);
+}
+
+.hidden {
+    display: none;
+}
+
+#label {
+    margin: 10px 0 4px 0;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+#lock-icon {
+    display: inline-block;
+    margin-right: 6px;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+#probability-container {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 8px;
+    height: 16px;
+    margin-bottom: 4px;
+    overflow: hidden;
+}
+
+#probability-bar {
+    height: 100%;
+    width: 0%;
+    transition: width 1s ease, background-color 0.5s ease;
+}
+
+#probability-text {
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+pre {
+    font-size: 11px;
+    color: var(--text);
+    background: rgba(255, 255, 255, 0.02);
+    padding: 8px;
+    border-radius: 6px;
+    overflow-x: auto;
+}
+
+#error {
+    color: var(--danger);
+    margin-top: 8px;
+    font-size: 13px;
+}
+
+#external-checks {
+    margin-top: 6px;
+}
+
+@keyframes shake {
+    0% {
+        transform: translateX(0px);
+    }
+
+    25% {
+        transform: translateX(-3px);
+    }
+
+    50% {
+        transform: translateX(3px);
+    }
+
+    75% {
+        transform: translateX(-3px);
+    }
+
+    100% {
+        transform: translateX(0px);
+    }
+}
+
+.shake {
+    animation: shake 0.5s;
+}

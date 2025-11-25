@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  phishcheck:
+    build: .
+    ports:
+      - "80:8000"
+    volumes:
+      - ./backend/.env:/app/backend/.env
+    restart: always

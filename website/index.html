@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhishCheck - URL Phishing Detector</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shield-icon"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                <h1>PhishCheck</h1>
+            </div>
+            <p class="subtitle">Enter a URL to check if it's safe or phishing.</p>
+        </header>
+
+        <main>
+            <div class="input-group">
+                <input type="text" id="url-input" placeholder="https://example.com" autocomplete="off">
+                <button id="check-btn">Check URL</button>
+            </div>
+            <div id="error-message" class="error hidden"></div>
+
+            <div id="result-container" class="result-card hidden">
+                <div class="result-header">
+                    <div id="status-icon" class="status-icon"></div>
+                    <h2 id="result-label">Safe</h2>
+                </div>
+                
+                <div class="probability-section">
+                    <div class="prob-label">
+                        <span>Phishing Probability</span>
+                        <span id="prob-value">0%</span>
+                    </div>
+                    <div class="progress-bar-bg">
+                        <div id="progress-bar" class="progress-bar"></div>
+                    </div>
+                </div>
+
+                <div class="details-section">
+                    <h3>Analysis Details</h3>
+                    <div id="features-list" class="features-grid">
+                        <!-- Features will be populated here -->
+                    </div>
+                </div>
+                
+                <div id="safebrowsing-section" class="safebrowsing hidden">
+                    <h3>Google Safe Browsing</h3>
+                    <p id="safebrowsing-result">No threats found.</p>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2024 PhishCheck. Powered by Machine Learning.</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
